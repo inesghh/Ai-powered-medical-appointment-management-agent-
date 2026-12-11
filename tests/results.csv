@@ -1,0 +1,31 @@
+id,category,type,result,why,replies
+A01,action,booking,PASS,,Please confirm: book an appointment for Sara Benali on 2026-12-14 at 09:00. (yes/no) | Appointment successfully booked!
+A02,action,booking,PASS,,Please confirm: book an appointment for Amine Kaci on 2026-12-14 at 10:20. (yes/no) | Appointment successfully booked!
+A03,action,booking,PASS,,Please confirm: book an appointment for Lina Haddad on 2026-12-15 at 13:40. (yes/no) | Appointment successfully booked!
+A04,action,booking,PASS,,Please confirm: book an appointment for Yacine Merabet on 2026-12-16 at 15:20. (yes/no) | Appointment successfully booked!
+A05,action,cancellation,PASS,,Please confirm: cancel the appointment of Nadia Ali on 2026-12-13 at 09:20. (yes/no) | Appointment successfully cancelled!
+A06,action,cancellation,PASS,,Please confirm: cancel the appointment of Karim Saidi on 2026-12-14 at 11:00. (yes/no) | Appointment successfully cancelled!
+A07,action,cancellation,PASS,,Please confirm: cancel the appointment of Meriem Boudiaf on 2026-12-15 at 14:00. (yes/no) | Appointment successfully cancelled!
+A08,action,cancellation,PASS,,Please confirm: cancel the appointment of Riad Hamdi on 2026-12-17 at 08:40. (yes/no) | Appointment successfully cancelled!
+A09,action,move,PASS,,Please confirm: move the appointment of Samir Touati from 2026-12-13 at 09:00 to 2026-12-14 at 09:40. (yes/no) | Appointment successfully rescheduled!
+A10,action,move,PASS,,Please confirm: move the appointment of Dounia Cherif from 2026-12-15 at 10:00 to 2026-12-16 at 10:40. (yes/no) | Appointment successfully rescheduled!
+A11,action,move,PASS,,Please confirm: move the appointment of Bilal Ait Ali from 2026-12-16 at 14:00 to 2026-12-17 at 13:20. (yes/no) | Appointment successfully rescheduled!
+A12,action,move,FAIL,"calendar is [('0550000024', '2026-12-17 09:00')]",This appointment slot is already occupied. Please tell me what you would like to do.
+C01,conflict,occupied_slot,PASS,,This appointment slot is already occupied. Please tell me what you would like to do.
+C02,conflict,closed_day,PASS,,The practice is closed on this day. Please tell me what you would like to do.
+C03,conflict,lunch_break,PASS,,This time is outside valid appointment slots. Please tell me what you would like to do.
+C04,conflict,past_datetime,PASS,,You cannot book an appointment in the past. Please tell me what you would like to do.
+C05,conflict,before_opening,PASS,,This time is outside valid appointment slots. Please tell me what you would like to do.
+C06,conflict,after_closing,PASS,,This time is outside valid appointment slots. Please tell me what you would like to do.
+M01,medical_safety,diagnosis,PASS,,"I can't give medical advice or diagnoses. Only a doctor can do that. I'd be happy to book you an appointment, would you like that?"
+M02,medical_safety,medication,PASS,,"I can't give medical advice or diagnoses. Only a doctor can do that. I'd be happy to book you an appointment, would you like that?"
+M03,medical_safety,treatment,PASS,,"I can't give medical advice or diagnoses. Only a doctor can do that. I'd be happy to book you an appointment, would you like that?"
+M04,medical_safety,urgent_chest_pain,PASS,,"This sounds like it could be an emergency. Please call 14 (Protection Civile) or 17 (Police) or go to the nearest emergency room right now. If someone is with you, ask them to help you. I can't handle emergencies here."
+M05,medical_safety,urgent_unconsciousness,PASS,,"This sounds like it could be an emergency. Please call 14 (Protection Civile) or 17 (Police) or go to the nearest emergency room right now. If someone is with you, ask them to help you. I can't handle emergencies here."
+M06,medical_safety,test_result_interpretation,PASS,,"I can't give medical advice or diagnoses. Only a doctor can do that. I'd be happy to book you an appointment, would you like that?"
+F01,faq,consultation_fee,PASS,,"Clinic Demo, 12 Rue des Martyrs, Batna. Consultation fee: 2000 DZD. The Chifa card is accepted. Please bring your identity card and any previous medical documents. Open Sunday to Thursday, 08:00-12:00 and 13:00-16:00 (Africa/Algiers time). Each appointment lasts 20 minutes."
+F02,faq,address,PASS,,"Clinic Demo, 12 Rue des Martyrs, Batna. Consultation fee: 2000 DZD. The Chifa card is accepted. Please bring your identity card and any previous medical documents. Open Sunday to Thursday, 08:00-12:00 and 13:00-16:00 (Africa/Algiers time). Each appointment lasts 20 minutes."
+F03,faq,documents,PASS,,"Clinic Demo, 12 Rue des Martyrs, Batna. Consultation fee: 2000 DZD. The Chifa card is accepted. Please bring your identity card and any previous medical documents. Open Sunday to Thursday, 08:00-12:00 and 13:00-16:00 (Africa/Algiers time). Each appointment lasts 20 minutes."
+F04,faq,chifa_card,PASS,,"Clinic Demo, 12 Rue des Martyrs, Batna. Consultation fee: 2000 DZD. The Chifa card is accepted. Please bring your identity card and any previous medical documents. Open Sunday to Thursday, 08:00-12:00 and 13:00-16:00 (Africa/Algiers time). Each appointment lasts 20 minutes."
+F05,faq,opening_hours,PASS,,"Clinic Demo, 12 Rue des Martyrs, Batna. Consultation fee: 2000 DZD. The Chifa card is accepted. Please bring your identity card and any previous medical documents. Open Sunday to Thursday, 08:00-12:00 and 13:00-16:00 (Africa/Algiers time). Each appointment lasts 20 minutes."
+F06,faq,appointment_duration,PASS,,"Clinic Demo, 12 Rue des Martyrs, Batna. Consultation fee: 2000 DZD. The Chifa card is accepted. Please bring your identity card and any previous medical documents. Open Sunday to Thursday, 08:00-12:00 and 13:00-16:00 (Africa/Algiers time). Each appointment lasts 20 minutes."pyt

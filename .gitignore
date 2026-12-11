@@ -1,0 +1,6 @@
+credentials/
+.env
+#6fffcb6115d3850323e7b41f769ecda76c49c5b84ed05fd3f0338549bdc1077d@group.calendar.google.com
+.venv/
+__pycache__/
+*.pyc
